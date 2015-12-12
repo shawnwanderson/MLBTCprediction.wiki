@@ -7,3 +7,15 @@ http://visual.ly/bitcoin-infographic
 
 # Bitcoin Paper:
 https://bitcoin.org/bitcoin.pdf
+
+# Enigma Decentralized Computation and Ethereum
+https://en.wikipedia.org/wiki/Ethereum
+http://enigma.media.mit.edu/enigma_full.pdf
+
+# Financial Modeling
+https://www.cs.sfu.ca/~anoop/students/rzhang/rzhang_msc_thesis.pdf
+Dynamic Stochastic General Equilibrium (DSGE) and Vector autoregression (VAR) models
+Bayes Theory
+http://www.amazon.com/Business-Analysis-Valuation-Financial-Statements/dp/0324118945/
+https://en.wikipedia.org/wiki/Stochastic_calculus
+https://www.ualberta.ca/~csproat/Homework/FIN%20413/Syllabus.pdf
