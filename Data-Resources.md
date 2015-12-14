@@ -1,3 +1,10 @@
+#Bitcoin Data
+http://www.coindesk.com/9-useful-bitcoin-data-resources/
+
+#Blog's
+https://blog.blockchain.com/
+https://developers.coinbase.com/blog
+
 # InfoGraphics:
 https://bitcoinmagazine.com/articles/bitcoin-is-growing-up-an-infographic-of-the-bitcoin-ecosystem-1447865097
 
