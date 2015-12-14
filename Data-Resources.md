@@ -36,4 +36,5 @@ http://finrm.org/Future_of_Bitcoin.pdf
 https://www.researchgate.net/profile/Martina_Matta/publication/279917417_Bitcoin_Spread_Prediction_Using_Social_And_Web_Search_Media/links/559e2dbd08aeb45d1715f63b.pdf
 http://papers.ssrn.com/sol3/Papers.cfm?abstract_id=2607167
 http://aosc.umd.edu/~ide/data/teaching/amsc663/14fall/amsc663_14midyearreport_stefan_poikonen.pdf
+http://bravenewcoin.com/bitcoin-basics/reference-papers/
 
