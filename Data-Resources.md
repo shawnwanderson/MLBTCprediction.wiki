@@ -4,6 +4,7 @@ https://blockchain.info/api
 
 #Bitcoin Data
 http://www.coindesk.com/9-useful-bitcoin-data-resources/
+http://bravenewcoin.com/price/methodology/
 
 #Blog's
 https://blog.blockchain.com/
