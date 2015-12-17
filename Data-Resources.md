@@ -30,8 +30,7 @@ https://en.wikipedia.org/wiki/Stochastic_calculus
 
 https://www.ualberta.ca/~csproat/Homework/FIN%20413/Syllabus.pdf
 
-http://i.imgur.com/jLnrOuK.gif
-Metcalfes Law
+https://www.reddit.com/r/Bitcoin/comments/3x8ba9/bitcoins_metcalfes_law_relationship_between/
 
 # InfoGraphics:
 https://bitcoinmagazine.com/articles/bitcoin-is-growing-up-an-infographic-of-the-bitcoin-ecosystem-1447865097
