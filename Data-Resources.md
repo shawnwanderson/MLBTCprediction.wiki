@@ -7,6 +7,8 @@ http://www.coindesk.com/9-useful-bitcoin-data-resources/
 
 http://bravenewcoin.com/price/methodology/
 
+https://github.com/crm416/altcoin-analysis
+
 #Blog's
 https://blog.blockchain.com/
 
