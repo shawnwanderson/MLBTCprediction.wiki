@@ -60,4 +60,6 @@ http://aosc.umd.edu/~ide/data/teaching/amsc663/14fall/amsc663_14midyearreport_st
 
 http://bravenewcoin.com/bitcoin-basics/reference-papers/
 
+https://www.researchgate.net/publication/282152077_The_Predictor_Impact_of_Web_Search_Media_On_Bitcoin_Trading_Volumes
+
 
